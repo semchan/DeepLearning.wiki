@@ -1,5 +1,5 @@
 #  OCR （Optical Character Recognition，光学字符识别）
-一.一些作者的研究主页
+* 一.一些作者的研究主页
 Scottleishman：多伦多大学计算机系机器学习小组，主页可以下载到作者的发表的论文，硕士学位论文等。
 http://www.cs.toronto.edu/~scottl/
 http://www.cs.toronto.edu/~scottl/research/icdar2005.pdf
@@ -12,7 +12,7 @@ Jin Chen：在读博士，里海大学，研究的是手写字符识别，噪声
 http://www.cse.lehigh.edu/~jic207/
 有关OCR,文档方面的研究还算比较成熟，现在也不算是一个热点（一家之言），作者主页比较难找，相关代码也少，一般是看论文，搜索作者的名字，用google，一般第一个是作者的主页，上面有研究的文档，有的时候还有代码。
 
-二.相关的数据集
+* 二.相关的数据集
 1. 场景，印刷字符http://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/
 2. 文档分析与识别国际大会（ICDAR）第十一届的数据集（在中国北京召开的）里面有印刷文档，在线手写，离线手写，总之数据很全，介绍的很全。另外每一届的ICDAR也是有相关的数据集。
 http://www.iapr-tc11.org/mediawiki/index.php/Datasets_List
