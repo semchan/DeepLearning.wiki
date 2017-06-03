@@ -1,4 +1,4 @@
-# ### OCR （Optical Character Recognition，光学字符识别）
+ OCR （Optical Character Recognition，光学字符识别）
 一.一些作者的研究主页
 Scottleishman：多伦多大学计算机系机器学习小组，主页可以下载到作者的发表的论文，硕士学位论文等。
 http://www.cs.toronto.edu/~scottl/
