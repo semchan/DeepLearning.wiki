@@ -1,11 +1,13 @@
 #  OCR （Optical Character Recognition，光学字符识别）
 * 一.一些作者的研究主页
 Scottleishman：多伦多大学计算机系机器学习小组，主页可以下载到作者的发表的论文，硕士学位论文等。
+
 http://www.cs.toronto.edu/~scottl/
 
-***
 http://www.cs.toronto.edu/~scottl/research/icdar2005.pdf
+
 http://www.cs.toronto.edu/~scottl/research/msc_thesis.pdf
+
 Teode Campos：英国谢菲尔德大学，字符识别只是其研究很小的一个方面。
 http://personal.ee.surrey.ac.uk/Personal/T.Decampos/                
 Jinyu Zuo：美国西弗吉尼亚大学博士，研究的是关于表格文档结构分析，也是一小部分
