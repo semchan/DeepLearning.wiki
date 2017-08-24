@@ -4,3 +4,4 @@ http://blog.csdn.net/class_brick/article/details/72934068
 
 https://yq.aliyun.com/articles/176252
 
+step by step for tensorflow: http://www.tensorfly.cn/tfdoc/get_started/os_setup.html
