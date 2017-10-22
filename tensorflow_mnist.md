@@ -20,3 +20,16 @@ y_ = tf.placeholder(tf.float32, [None, 10]) # 输入的真实值的占位符
 cross_entropy = tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(y, y_))  
 #采用 SGD 作为优化器  
 train_step = tf.train.GradientDescentOptimizer(0.5).minimize(cross_entropy)  
+
+# 训练模型
+已经设置好了模型，在训练之前，需要先初始化我们创建的变量，以及在会话中启动模型。  
+#这里使用 InteractiveSession()来创建交互式上下文的 TensorFlow 会话  
+#与常规会话不同的是，交互式会话会成为默认会话  
+#格法（如 tf.Tensor.eval 和 tf.Operation.run）都可以使用该会话来运行操作（OP）  
+sess = tf.InteractiveSession()  
+tf.global_variables_initializer().run()  
+我们让模型循环训练 1000 次，在每次循环中我们都随机抓取训练数据中 100 个数据点，来替换之前的占位符。  
+# Train  
+for _ in range(1000):  
+batch_xs, batch_ys = mnist.train.next_batch(100)  
+sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys}  
