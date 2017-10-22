@@ -29,7 +29,20 @@ train_step = tf.train.GradientDescentOptimizer(0.5).minimize(cross_entropy)
 sess = tf.InteractiveSession()  
 tf.global_variables_initializer().run()  
 我们让模型循环训练 1000 次，在每次循环中我们都随机抓取训练数据中 100 个数据点，来替换之前的占位符。  
-# Train  
+#Train  
 for _ in range(1000):  
 batch_xs, batch_ys = mnist.train.next_batch(100)  
-sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys}  
+sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys}   
+这种训练格式称为随机训练（stochastic training），使用 SGD 格法进行梯度下降，也就是每次从训练数据集中随机抓取一小部分数据进行梯度下降训练。正如我们在 4.7.5 节中讲到的，与每次对所有训练数据进行计算的 BGD 相比，SGD 既能够学习到数据集的总体特征，又能够加速训练过程。模型训练好了之后，如何来评估模型的性能呢？  
+
+# 评估模型
+tf.argmax(y,1)返回的是模型对任一输入 x 预测到的标记值，tf.argmax(y_,1)代表正确的标记值。我们用 tf.equal 来检测预测值和真实值是否匹配，并且将预测后得到的布尔值转化成浮点数，并取平均值。代码如下：  
+#评估训练好的模型  
+correct_prediction = tf.equal(tf.argmax(y, 1), tf.argmax(y_, 1)) # 计算预测值和真实值  
+accuracy = tf.reduce_mean(tf.cast(correct_prediction, tf.float32)) # 布尔型转化为浮点数，并取平均值，得到准确率  
+# 计算模型在测试集上的准确率  
+print(sess.run(accuracy, feed_dict={x: mnist.test.images,  
+y_: mnist.test.labels}))  
+评估模型输出的结果为：  
+0.9179   
+也就是说，最终的准确率是 91.7%。接下来我们用卷积神经格络（CNN）模型，配合TensorBoard可视化工具，直观地看看在训练过程中都发生了什么，以及能不能得到更高的准确率  
