@@ -40,7 +40,7 @@ tf.argmax(y,1)返回的是模型对任一输入 x 预测到的标记值，tf.arg
 #评估训练好的模型  
 correct_prediction = tf.equal(tf.argmax(y, 1), tf.argmax(y_, 1)) # 计算预测值和真实值  
 accuracy = tf.reduce_mean(tf.cast(correct_prediction, tf.float32)) # 布尔型转化为浮点数，并取平均值，得到准确率  
-# 计算模型在测试集上的准确率  
+#计算模型在测试集上的准确率  
 print(sess.run(accuracy, feed_dict={x: mnist.test.images,  
 y_: mnist.test.labels}))  
 评估模型输出的结果为：  
