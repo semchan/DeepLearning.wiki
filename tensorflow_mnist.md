@@ -1,4 +1,6 @@
-http://www.cnblogs.com/rgvb178/p/6052541.html
+http://www.cnblogs.com/rgvb178/p/6052541.html  
+network implementation:  
+http://blog.csdn.net/oliverkingli/article/details/73849228  
 # 加载数据
 我们需要导入 input_data.py 文件，使用 tensorflow.contrib.learn 中的 read_data_sets 来加载数据，代码如下:  
 from tensorflow.examples.tutorials.mnist import input_data  
