@@ -33,3 +33,6 @@ sudo pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/t
 
 
 sudo  pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/protobuf-3.0.0b2.post2-cp27-none-linux_x86_64.whl
+
+How to use tensorboard?  
+https://my.oschina.net/yilian/blog/661900  
