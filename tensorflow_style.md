@@ -3,3 +3,5 @@
 3. refer the below link: https://github.com/anishathalye/neural-style  
 
 reference link: http://blog.csdn.net/wopawn/article/details/52781426
+
+python neural_style.py --content ./timg.jpg --styles ./1-style.jpg --output new.jpg
