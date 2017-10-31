@@ -36,3 +36,5 @@ sudo  pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/
 
 How to use tensorboard?  
 https://my.oschina.net/yilian/blog/661900  
+
+pip install --upgrade tensorflow-gpu
