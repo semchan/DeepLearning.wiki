@@ -17,4 +17,5 @@ yolo source code:
 https://github.com/hgpvision/darknet/blob/b1d1e2adbbfd3c76540f496e033e5ef025ffb521/src/image.c
 
 https://github.com/AlexeyAB/darknet#how-to-compile-on-windows
+https://blog.csdn.net/timeflyhigh/article/details/52015152
 
