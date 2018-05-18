@@ -18,6 +18,8 @@ https://github.com/hgpvision/darknet/blob/b1d1e2adbbfd3c76540f496e033e5ef025ffb5
 
 https://github.com/AlexeyAB/darknet#how-to-compile-on-windows
 https://blog.csdn.net/timeflyhigh/article/details/52015152
+
 yolo视频检测例子：
 https://blog.csdn.net/weixin_35654926/article/details/76851318
+https://blog.csdn.net/vvyuervv/article/details/77160262
 
