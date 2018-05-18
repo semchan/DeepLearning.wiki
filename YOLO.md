@@ -79,6 +79,10 @@ video_writer.release()
 
 ./darknet detector demo ./cfg/voc.data ./cfg/yolov3-voc_custom.cfg ./results/yolov3-voc_custom_400.weights saveVideo.mp4
 
+yolo on tensorflow:
+
+https://github.com/gliese581gg/YOLO_tensorflow
+
 
 
 
