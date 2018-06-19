@@ -23,3 +23,5 @@ yolo视频检测例子：
 https://blog.csdn.net/weixin_35654926/article/details/76851318
 https://blog.csdn.net/vvyuervv/article/details/77160262
 
+https://github.com/liuwei16/Yolo-vs2013/tree/master/darknet_lgz
+
