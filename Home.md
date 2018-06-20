@@ -25,3 +25,5 @@ https://blog.csdn.net/vvyuervv/article/details/77160262
 
 https://github.com/liuwei16/Yolo-vs2013/tree/master/darknet_lgz
 
+https://blog.csdn.net/xiaoye5606/article/details/62439298
+
