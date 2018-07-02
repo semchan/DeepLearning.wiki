@@ -19,7 +19,7 @@ from PIL import Image
 import random
 sys.path.insert(0,imgaug_root)
 work_root = os.path.dirname(__file__)
-workpd_dir=os.path.join(work_root,"CM_Buffer_detection_data/train/")
+workpd_dir=os.path.join(work_root,"/train/")
 dirtest=0
 def main():
 
@@ -413,6 +413,288 @@ def sapepp_imgs(src_path,dst_path):
 
 if __name__ == "__main__":
     main()
+
+
+
+
+
+
+
+
+#!/usr/bin/env python
+"""
+data_preprocess.py is in order to preprocess image data of cm buffer detection.
+
+
+By default it configures and runs the Caffe reference ImageNet model.
+"""
+
+
+
+img_path_src="/home/embedded/UF/img_bounding/VOC2017/JPEGImages/"
+img_path_dst="/home/embedded/UF/img_bounding/VOC2017/JPEGImages_Out"
+xml_src_path="/home/embedded/UF/img_bounding/VOC2017/Annotations"
+xml_dst_path="/home/embedded/UF/img_bounding/VOC2017/Annotations_Out"
+
+import pickle
+import os
+import cv2
+import numpy as np
+import imgaug as ia
+import glob as gb 
+import matplotlib.pyplot as plt
+import xml.etree.ElementTree as ET 
+
+from os import getcwd
+from PIL import Image
+from scipy import misc, ndimage
+from imgaug import augmenters as iaa
+from skimage import data, exposure, img_as_float
+
+
+ia.seed(1)
+
+def main():
+    #adjust_gamma_imgs(img_path_src,img_path_dst) 
+    #fliprlud_imgs(img_path_src,img_path_dst)
+
+    fliprlud_imgs_with_bndbox(img_path_src,img_path_dst,xml_src_path,xml_dst_path)
+      
+    # sharpen_imgs(img_path_dst,img_path_dst)
+    # sapepp_imgs(img_path_dst,img_path_dst)
+
+
+def adjust_gamma_imgs(src_path,dst_path): 
+    filelist = os.listdir(src_path)
+    total_num = len(filelist)
+    i = 0
+    for item in filelist:
+        if item.endswith('.jpg'):
+            print(item)
+            src = os.path.join(os.path.abspath(src_path), item)
+            dst = os.path.join(os.path.abspath(dst_path), 'gamma'+item)
+            img = cv2.imread(src,0)
+            gam2= exposure.adjust_gamma(img, 0.5)
+            cv2.imwrite(dst,gam2)
+            print 'converting %s to %s ...' % (src,dst)
+            i = i + 1
+    print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+def fliprlud_imgs(src_path,dst_path):
+    filelist = os.listdir(src_path)
+    total_num = len(filelist)
+    i = 0
+    for item in filelist:
+        if item.endswith('.jpg'):
+            #print(item)
+            src = os.path.join(os.path.abspath(src_path), item)
+            # dst = os.path.join(os.path.abspath(dst_path), str(i) + '.jpg')
+            dst1 = os.path.join(os.path.abspath(dst_path), 'fliplr'+item)
+            img = cv2.imread(src,0)
+            seq = iaa.Fliplr(1.0)           
+            img_fliplr = seq.augment_image(img)
+            cv2.imwrite(dst1,img_fliplr)
+            print 'converting %s to %s ...' % (src,dst1)
+
+            dst2 = os.path.join(os.path.abspath(dst_path), 'flipud'+item)
+            seq = iaa.Flipud(1.0)
+            img_flipud = seq.augment_image(img)
+            cv2.imwrite(dst2,img_flipud)
+            # misc.imsave(workpd_dir+"%d_fliplrud/%s_fliplr.jpg"%(i,img_name[j],),images_aug )
+            print 'converting %s to %s ...' % (src,dst2)
+            i = i + 1
+    print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+def sharpen_imgs(src_path,dst_path):
+    filelist = os.listdir(src_path)
+    total_num = len(filelist)
+    i = 0
+    for item in filelist:
+        if item.endswith('.jpg'):
+            #print(item)
+            src = os.path.join(os.path.abspath(src_path), item)
+            # dst = os.path.join(os.path.abspath(dst_path), str(i) + '.jpg')
+            dst1 = os.path.join(os.path.abspath(dst_path), 'sharpen05'+item)
+            img = cv2.imread(src,0)
+            seq = iaa.Sharpen(alpha=1, lightness=0.5)           
+            img_fliplr = seq.augment_image(img)
+            cv2.imwrite(dst1,img_fliplr)
+            print 'converting %s to %s ...' % (src,dst1)
+
+            dst2 = os.path.join(os.path.abspath(dst_path), 'sharpen15'+item)
+            seq = iaa.Sharpen(alpha=1, lightness=1.5)
+            img_flipud = seq.augment_image(img)
+            cv2.imwrite(dst2,img_flipud)
+            # misc.imsave(workpd_dir+"%d_fliplrud/%s_fliplr.jpg"%(i,img_name[j],),images_aug )
+            print 'converting %s to %s ...' % (src,dst2)
+            i = i + 1
+    print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+def sapepp_imgs(src_path,dst_path):
+    filelist = os.listdir(src_path)
+    total_num = len(filelist)
+    i = 0
+    for item in filelist:
+        if item.endswith('.jpg'):
+            # #print(item)
+            src = os.path.join(os.path.abspath(src_path), item)
+            # # dst = os.path.join(os.path.abspath(dst_path), str(i) + '.jpg')
+            dst1 = os.path.join(os.path.abspath(dst_path), 'Salt'+item)
+            img = cv2.imread(src,0)
+            # seq = iaa.Salt(p=0.05)           
+            # img_fliplr = seq.augment_image(img)
+            # cv2.imwrite(dst1,img_fliplr)
+            # print 'converting %s to %s ...' % (src,dst1)
+
+            # dst2 = os.path.join(os.path.abspath(dst_path), 'Pepper'+item)
+            # seq = iaa.Pepper(p=0.005)
+            # img_flipud = seq.augment_image(img)
+            # cv2.imwrite(dst2,img_flipud)
+            # # misc.imsave(workpd_dir+"%d_fliplrud/%s_fliplr.jpg"%(i,img_name[j],),images_aug )
+            # print 'converting %s to %s ...' % (src,dst2)
+
+            dst3 = os.path.join(os.path.abspath(dst_path), 'SaltAndPepper'+item)
+            seq = iaa.SaltAndPepper(p=0.005)
+            img_flipud = seq.augment_image(img)
+            cv2.imwrite(dst3,img_flipud)
+            # misc.imsave(workpd_dir+"%d_fliplrud/%s_fliplr.jpg"%(i,img_name[j],),images_aug )
+            print 'converting %s to %s ...' % (src,dst3)
+
+            i = i + 1
+    print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+
+
+
+
+def adjust_gamma_xml(src_path,dst_path):
+    filelist = os.listdir(src_path)
+    total_num = len(filelist)
+    i = 0
+    for item in filelist:
+        if item.endswith('.xml'):
+            print(item)
+            src = os.path.join(os.path.abspath(src_path), item)
+            in_file = open(src)
+            tree = ET.parse(in_file)
+            dst = os.path.join(os.path.abspath(dst_path), 'gamma'+item)
+            img = cv2.imread(src,0)
+            gam2= exposure.adjust_gamma(img, 0.5)
+            cv2.imwrite(dst,gam2)
+            print 'converting %s to %s ...' % (src,dst)
+            i = i + 1
+    print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+def read_xml_annotation(root,image_id):
+    in_file = open(os.path.join(root,image_id))
+    tree = ET.parse(in_file)
+    root = tree.getroot()
+    bndboxlist = []
+    for obj in root.findall('object'):
+        bndbox = obj.find('bndbox')
+        item = []
+        xmin = int(bndbox.find('xmin').text)
+        item.append(xmin)
+        xmax = int(bndbox.find('xmax').text)
+        item.append(xmax)
+        ymin = int(bndbox.find('ymin').text)
+        item.append(ymin)
+        ymax = int(bndbox.find('ymax').text)
+        item.append(ymax)
+        bndboxlist.append(item)
+    return bndboxlist
+
+
+def write_xml_annotation(root, image_id, bndboxlist):
+    in_file = open(os.path.join(root, str(image_id)+'.xml'))
+    tree = ET.parse(in_file)
+    xmlroot = tree.getroot() 
+    object = xmlroot.find('object')
+    bndbox = object.find('bndbox')
+
+    root = tree.getroot()
+
+    bndboxlist = []
+
+    i = 0
+    for obj in root.findall('object'):
+        bndbox = obj.find('bndbox')
+        xmin = bndbox.find('xmin')
+        xmin.text = str(new_target[i][0])
+        ymin = bndbox.find('ymin')
+        ymin.text = str(new_target[i][1])
+        xmax = bndbox.find('xmax')
+        xmax.text = str(new_target[i][2])
+        ymax = bndbox.find('ymax')
+        ymax.text = str(new_target[i][3])
+        i = i+1
+
+    tree.write(os.path.join(root,str(image_id)+'.xml'))        
+
+
+
+
+# def fliprlud_imgs_with_bndbox(src_path,dst_path,xml_src_path,xml_dst_path):
+#     filelist = os.listdir(src_path)
+#     total_num = len(filelist)
+#     i = 0
+#     for item in filelist:
+#         if item.endswith('.jpg'):
+#             src = os.path.join(os.path.abspath(src_path), item)
+#             dst1 = os.path.join(os.path.abspath(dst_path), 'fliplr'+item+'.jpg')            
+#             img = cv2.imread(src,0)
+
+#             bndbox = read_xml_annotation(xml_src_path, 'fliplr'+item+'.xml')
+#             seq = iaa.Fliplr(1.0)           
+#             img_fliplr = seq.augment_image(img)
+#             cv2.imwrite(dst1,img_fliplr)
+#             print 'converting %s to %s ...' % (src,dst1)
+
+
+#             ia_bdbox=[]
+#             for box in bndbox:
+#                 ia_bdbox.append(ia.BoundingBox(x1=box[0], y1=box[2], x2=box[1], y2=box[3]))
+#             bbs = ia.BoundingBoxesOnImage(ia_bdbox,shape=img.shape)
+#             seq_det = seq.to_deterministic()
+#             image_aug = seq_det.augment_images([img])[0]
+#             bbs_aug = seq_det.augment_bounding_boxes([bbs])[0]
+#             before  = bbs.bounding_boxes
+#             after = bbs_aug.bounding_boxes
+
+#             for bbs_bndbox in before:
+#                 ibndbox = []
+#                 ibndbox.append(int(bbs_bndbox.x1))
+#                 ibndbox.append(int(bbs_bndbox.y1))
+#                 ibndbox.append(int(bbs_bndbox.x2))
+#                 ibndbox.append(int(bbs_bndbox.y2))
+#                 print ibndbox
+
+#             for bbs_bndbox in after:
+#                 ibndbox = []
+#                 ibndbox.append(int(bbs_bndbox.x1))
+#                 ibndbox.append(int(bbs_bndbox.y1))
+#                 ibndbox.append(int(bbs_bndbox.x2))
+#                 ibndbox.append(int(bbs_bndbox.y2))
+#                 print ibndbox   
+
+#             write_xml_annotation(xml_dst_path, 'fliplr'+item, after)
+
+
+#             dst2 = os.path.join(os.path.abspath(dst_path), 'flipud'+item)
+#             seq = iaa.Flipud(1.0)
+#             img_flipud = seq.augment_image(img)
+#             cv2.imwrite(dst2,img_flipud)
+#             print 'converting %s to %s ...' % (src,dst2)
+#             i = i + 1
+#     print 'total %d to rename & converted %d jpgs' % (total_num, i)
+
+if __name__ == "__main__":
+    main()
+
+
+
+
+
 
 
 
