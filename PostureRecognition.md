@@ -3,3 +3,4 @@
 2. libfreenect: https://github.com/OpenKinect/libfreenect
 3. libfreenect2: https://github.com/OpenKinect/libfreenect2
 4. Openpose: https://github.com/CMU-Perceptual-Computing-Lab/openpose
+5. Densepose: https://github.com/facebookresearch/Densepose
