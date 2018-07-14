@@ -1,42 +1,7 @@
-1.labeling
-refer: https://blog.csdn.net/wonengguwozai/article/details/77140885
-pip install labelImg
+1.Introduction for object detection:
+https://www.cnblogs.com/skyfsm/p/6806246.html
+http://www.360doc.com/content/18/0320/11/52505666_738677892.shtml
 
-#!/bin/bash
-
-#simple script for resizing images in all class directories
-#also reformats everything from whatever to png
-
-if [ `ls test-images/*/*.jpg 2> /dev/null | wc -l ` -gt 0 ]; then
-  echo hi
-  for file in test-images/*/*.jpg; do
-    convert "$file" -resize 28x28\! "${file%.*}.png"
-    file "$file" #uncomment for testing
-    rm "$file"
-  done
-fi
-
-if [ `ls test-images/*/*.png 2> /dev/null | wc -l ` -gt 0 ]; then
-  echo hi
-  for file in test-images/*/*.png; do
-    convert "$file" -resize 28x28\! "${file%.*}.png"
-    file "$file" #uncomment for testing
-  done
-fi
-
-if [ `ls training-images/*/*.jpg 2> /dev/null | wc -l ` -gt 0 ]; then
-  echo hi
-  for file in training-images/*/*.jpg; do
-    convert "$file" -resize 28x28\! "${file%.*}.png"
-    file "$file" #uncomment for testing
-    rm "$file"
-  done
-fi
-
-if [ `ls training-images/*/*.png 2> /dev/null | wc -l ` -gt 0 ]; then
-  echo hi
-  for file in training-images/*/*.png; do
-    convert "$file" -resize 28x28\! "${file%.*}.png"
-    file "$file" #uncomment for testing
-  done
-fi
+2.Source for object detection:
+https://blog.csdn.net/zhang11wu4/article/details/53967688
+https://handong1587.github.io/deep_learning/2015/10/09/nlp.html
