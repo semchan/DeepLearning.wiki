@@ -28,3 +28,6 @@ https://github.com/liuwei16/Yolo-vs2013/tree/master/darknet_lgz
 https://blog.csdn.net/xiaoye5606/article/details/62439298
 
 https://handong1587.github.io/index.html
+
+dataset:
+http://deeplearning.net/datasets/
