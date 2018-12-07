@@ -33,3 +33,5 @@ dataset:
 http://deeplearning.net/datasets/
 
 https://github.com//yoosan/video-understanding-dataset
+
+https://github.com/jinwchoi/awesome-action-recognition
