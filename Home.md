@@ -40,4 +40,6 @@ https://github.com/jbhuang0604/awesome-computer-vision
 
 https://github.com/handong1587/handong1587.github.io/blob/master/_posts/deep_learning/2015-10-09-video-applications.md
 
+https://tangzhenyu.github.io/deep_learning/2015/01/09/video-applications.html
+
 Detecting events and key actors in multi-person videos
