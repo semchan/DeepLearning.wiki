@@ -35,5 +35,6 @@ http://deeplearning.net/datasets/
 https://github.com//yoosan/video-understanding-dataset
 
 https://github.com/jinwchoi/awesome-action-recognition
+https://github.com/jbhuang0604/awesome-computer-vision
 
 Detecting events and key actors in multi-person videos
