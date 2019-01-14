@@ -43,3 +43,5 @@ https://github.com/handong1587/handong1587.github.io/blob/master/_posts/deep_lea
 https://tangzhenyu.github.io/deep_learning/2015/01/09/video-applications.html
 
 Detecting events and key actors in multi-person videos
+
+https://github.com/Ewenwan/MVision/tree/master/CNN/Action_Recognition
