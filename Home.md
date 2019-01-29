@@ -47,3 +47,5 @@ Detecting events and key actors in multi-person videos
 https://github.com/Ewenwan/MVision/tree/master/CNN/Action_Recognition
 
 https://github.com/Microsoft/vscode
+
+paper: https://blog.csdn.net/lvshu_yuan/article/details/80468425
