@@ -27,3 +27,20 @@
 https://github.com/wizyoung/SST-Tensorflow
 
 https://github.com/chuckcho/video-caffe
+build command:
+git clone https://github.com/chuckcho/video-caffe.git
+
+cd video-caffe
+
+** add below info into the "CMakeLists.txt"
+** * SET( CMAKE_CXX_FLAGS "-std=c++11 -O3") 
+
+mkdir build& cd build
+
+cmake ..
+
+make all -j8
+
+make install
+
+make runtest
