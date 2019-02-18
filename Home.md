@@ -1,6 +1,10 @@
 Welcome to the DeepLearning wiki!
 
-caffe: training: http://blog.csdn.net/sinat_30071459/article/details/51679995
+caffe: 
+
+install: https://blog.csdn.net/yhaolpz/article/details/71375762
+
+training: http://blog.csdn.net/sinat_30071459/article/details/51679995
 
 [Usefull Links](https://github.com/semchan/DeepLearning/wiki/Usefull-links)
 
