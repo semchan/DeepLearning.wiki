@@ -3,6 +3,10 @@ Welcome to the DeepLearning wiki!
 caffe: 
 
 install: https://blog.csdn.net/yhaolpz/article/details/71375762
+modify the Makefile:
+CXXFLAGS += -pthread -fPIC $(COMMON_FLAGS) $(WARNINGS) -std=c++11
+NVCCFLAGS += -D_FORCE_INLINES -ccbin=$(CXX) -Xcompiler -fPIC $(COMMON_FLAGS) -std=c++11
+LINKFLAGS += -pthread -fPIC $(COMMON_FLAGS) $(WARNINGS) -std=c++11
 
 training: http://blog.csdn.net/sinat_30071459/article/details/51679995
 
