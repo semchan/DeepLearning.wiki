@@ -1,5 +1,20 @@
 Tensorflow install on ubuntu:[https://www.leiphone.com/news/201606/ORlQ7uK3TIW8xVGF.html](https://www.leiphone.com/news/201606/ORlQ7uK3TIW8xVGF.html)
 
+Linux
+Version 	Python version 	Compiler 	Build tools
+tensorflow-1.11.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.15.0
+tensorflow-1.10.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.15.0
+tensorflow-1.9.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.11.0
+tensorflow-1.8.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.10.0
+tensorflow-1.7.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.10.0
+tensorflow-1.6.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.9.0
+tensorflow-1.5.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.8.0
+tensorflow-1.4.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.5.4
+tensorflow-1.3.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.4.5
+tensorflow-1.2.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.4.5
+tensorflow-1.1.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.4.2
+tensorflow-1.0.0 	2.7, 3.3-3.6 	GCC 4.8 	Bazel 0.4.2
+
 http://blog.csdn.net/class_brick/article/details/72934068
 
 https://yq.aliyun.com/articles/176252
