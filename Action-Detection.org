@@ -24,6 +24,13 @@
 |	2018	|	A Closer Look at Spatiotemporal Convolutions for Action Recognition	|	https://github.com/facebookresearch/VMZ	|	R(2+1)D	|	UCF101-97.3%, HMDB51-78.7%	|
 
 
+open source for c3d:
+https://github.com/facebook/C3D
+https://github.com/hx173149/C3D-tensorflow
+https://github.com/jfzhang95/pytorch-video-recognition.git
+https://github.com/axon-research/c3d-keras
+
+
 https://www.jianshu.com/p/a4cc71126796
 
 https://github.com/jinwchoi/awesome-action-recognition
