@@ -7,6 +7,7 @@ https://github.com/axon-research/c3d-keras <br />
 # p3d<br />
 https://github.com/ZhaofanQiu/pseudo-3d-residual-networks<br />
 https://github.com/feiyin0719/p3d_tf<br />
+https://github.com/jfzhang95/pytorch-video-recognition<br />
 
 
 # others<br />
