@@ -13,6 +13,7 @@ https://github.com/jfzhang95/pytorch-video-recognition<br />
 pip install tensorboardX<br />
 pip install tqdm<br />
 pip install -U scikit-learn<br />
+pip install pylint<br />
 pip install torch torchvision<br />
 
 # others<br />
