@@ -9,6 +9,8 @@ https://github.com/ZhaofanQiu/pseudo-3d-residual-networks<br />
 https://github.com/feiyin0719/p3d_tf<br />
 https://github.com/jfzhang95/pytorch-video-recognition<br />
 
+# how to install pythorch?<br />
+pip install torch torchvision<br />
 
 # others<br />
 https://www.jianshu.com/p/a4cc71126796
