@@ -1,4 +1,8 @@
 Welcome to the DeepLearning wiki!
+pytorch:
+
+https://github.com/zergtant/pytorch-handbook
+
 
 caffe: 
 
