@@ -31,6 +31,10 @@ https://github.com/chuckcho/video-caffe
 build command:
 git clone https://github.com/chuckcho/video-caffe.git
 
+LSTM:
+
+https://github.com/MRzzm/action-recognition-models-pytorch
+
 cd video-caffe
 
 ** add below info into the "CMakeLists.txt"
