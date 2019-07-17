@@ -65,3 +65,20 @@ https://github.com/Ewenwan/MVision/tree/master/CNN/Action_Recognition
 https://github.com/Microsoft/vscode
 
 paper: https://blog.csdn.net/lvshu_yuan/article/details/80468425
+
+Method	Model Size,M	FLOPS,G	Accuracy
+ResNet-50	92.00		80.80%
+P3D-A ResNet	98.00		83.70%
+C3D			
+R(2+1)D	33.30		
+I3D			
+G3D_O MBV3	4.66	4.52	77.05%
+G3DP1D_A MBV3	4.69	4.30	78.57%
+G3DP1D_B MBV3	4.69	4.30	77.70%
+G3DP1D_M MBV3	4.72	4.49	77.63%
+G2DP1D_O MBV3	4.36	3.91	69.37%
+G2DP1D_A MBV3	4.36	3.91	80.19%
+G2DP1D_B MBV3	4.36	3.91	79.97%
+G2DP1D_M MBV3	4.39	3.90	79.57%
+G2DP1D_A EB5			?
+G2DP1D_B EB5			?
