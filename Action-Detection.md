@@ -51,6 +51,7 @@ make install
 make runtest
 
 Combining 2D and 3D deep models for action recognition with depth information
+Human activity classification using long short-term memory network
 
 
 
