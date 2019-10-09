@@ -56,6 +56,8 @@ Human activity classification using long short-term memory network
 
 Human action recognition based on discriminant body regions selection
 
+Learning spatio-temporal features for action recognition from the side of the video
+
 
 
 
