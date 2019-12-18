@@ -1,4 +1,7 @@
 Welcome to the DeepLearning wiki!
+
+源码安装python3.6: https://blog.csdn.net/Carina_Cao/article/details/90210626
+
 https://github.com/Xilinx
 
 https://github.com/handong1587/handong1587.github.io
