@@ -1,4 +1,5 @@
 Welcome to the DeepLearning wiki!
+https://files.pythonhosted.org/packages/88/95/90e8c4c31cfc67248bf944ba42029295b77159982f532c5689bcfe4e9108/torch-1.3.1-cp36-cp36m-manylinux1_x86_64.whl
 
 源码安装python3.6: https://blog.csdn.net/Carina_Cao/article/details/90210626
 
